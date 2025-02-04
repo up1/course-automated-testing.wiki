@@ -45,7 +45,34 @@ Order is confirmed, user sees confirmation screen with order details.
 
 ## Phase 2: Architecture & Integration Test
 
+### High-Level Architecture View
+* Frontend
+* Backend
+  * Customer service
+  * Product service
+  * Cart service
+  * Payment service
+  * Order service
+  * Notification service
+* Database
+* External services
 
+### Integration test
+* Cart service -> payment service
+* Payment service -> Bank's payment gateway(external)
+
+### Example of Integration Test:
+```
+Name: Cart to Payment Service Integration
+Objective: Ensure that the payment service receives correct cart total, user info, and processes payment.
+Steps:
+  1. The user clicks “Checkout”.
+  2. The cart system calculates total and sends it to the payment service.
+  3. Payment service contacts external gateway (mock or sandbox).
+  4. Payment is approved, response is sent back.
+
+Expected Result: Properly formatted request/response, correct status code, success message.
+```
 ## Phase 3: Design & Functional Test
 
 
