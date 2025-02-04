@@ -99,5 +99,13 @@ Name: Testing the search function end-to-end.
 
 Discussion: Identify test data (e.g., “Laptop” in the database) and potential edge cases (empty search, special characters).
 ```
+
 ## Phase 4: Development & Unit Test
+* Coding: Implementation of the classes, methods, and controllers described in the design.
+* Version Control & CI: Using Git, GitHub Actions, or similar for code reviews and continuous integration.
+
+### Unit Test
+* Definition: Tests the smallest components (classes/methods) in isolation.
+* Mapping: Unit Test <-> Development.
+* Discuss code coverage, mocking dependencies (if needed), and how good unit tests can prevent regressions.
 
