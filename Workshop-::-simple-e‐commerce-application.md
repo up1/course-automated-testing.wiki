@@ -75,6 +75,29 @@ Expected Result: Properly formatted request/response, correct status code, succe
 ```
 ## Phase 3: Design & Functional Test
 
+### Design of Key Components
+* Detailed Design
+  * UML class diagrams 
+  * Data structure/modeling
+* Considerations
+  * UI design mockups (wireframes)
+  * Non-functional aspects (performance, security)
 
+### Function test ?
+* Ensures the end-to-end functionality meets the design specs.
+* Mapping: Functional/System Test <-> Detailed Design.
+
+### Example of Functional Test Cases
+* Based on the detailed design:
+```
+Name: Testing the search function end-to-end.
+  1. Open the homepage.
+  2. Type in a search query (“Laptop”).
+  3. Click “Search” → System retrieves and displays matching products.
+  4. Click on a product to view details.
+  5. Verify correct product info is displayed.
+
+Discussion: Identify test data (e.g., “Laptop” in the database) and potential edge cases (empty search, special characters).
+```
 ## Phase 4: Development & Unit Test
 
