@@ -1,4 +1,4 @@
-# Workshop :: simple e-commerce application
+# Workshop :: Simple e-commerce application
 
 ## Target Audience
 * Software testers and QA engineers
